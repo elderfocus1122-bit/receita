@@ -1,0 +1,41 @@
+*{
+    h1{
+        color: #6E3B1E;
+        border:1px solid #4A2511;
+        border-radius: 30px;
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+    h2{
+        color: #6E3B1E;
+    }
+    text-align: center;
+    p{
+        font-size: 20px;
+        color: #905131;
+    }
+    table{
+        width: 100%;text-align: center; background-color: #E5D5BE;
+    }
+    tr{
+        color: #4A2511;
+    }
+    th{
+        color:#6E3B1E;
+    }
+    td{
+        color: #905131 
+    }
+}
+body{
+    background-image: url(/curso-css/SITE_RECEITA/estilo.css/imagens/fundo.jpg);
+    background-size: cover;
+    background-repeat: repeat;
+}
+.lista{
+    li{
+        list-style-position: inside;
+        color: #905131;
+    }
+}
